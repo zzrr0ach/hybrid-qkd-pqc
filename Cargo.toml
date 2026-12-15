@@ -1,0 +1,11 @@
+[package]
+name = "hybrid-qkd-pqc"
+version = "0.1.0"
+edition = "2021"
+description = "Establecimiento híbrido de claves: BB84 (QKD) + LWE-KEM (PQC)"
+license = "MIT"
+repository = "https://github.com/zzrr0ach/hybrid-qkd-pqc"
+
+[dependencies]
+bb84-sim = { git = "https://github.com/zzrr0ach/bb84-sim" }
+lwe-kem = { git = "https://github.com/zzrr0ach/lwe-kem" }
